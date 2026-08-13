@@ -873,7 +873,7 @@ The project continues evolving through updates developed by **SpectroDinner DEV*
 
 | Version | Status | Highlights |
 |:------:|:------:|-------------|
-| 🚀 v1.12.0 | ✅ Released | PreVoid Update |
+| 🚀 v1.12.0 | ✅ Released | PreVoid Update II |
 | 🔮 Future Versions | 📅 Planned | New gameplay and architecture improvements |
 
 ---
