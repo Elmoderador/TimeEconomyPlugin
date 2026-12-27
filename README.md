@@ -12,7 +12,7 @@ Developed by **SpectroDinner DEV**
 
 A project by **SpectroDinner™**
 
-> *A modular Minecraft gameplay ecosystem built with Java 21 and Paper API.*
+> *A modular Minecraft gameplay ecosystem built with Java 25 and Paper API.*
 
 <br>
 
@@ -21,9 +21,9 @@ A project by **SpectroDinner™**
 <br>
 
 <img src="https://img.shields.io/badge/Minecraft-1.21.11+-5CB85C?style=for-the-badge">
-<img src="https://img.shields.io/badge/Java-21-E76F00?style=for-the-badge">
+<img src="https://img.shields.io/badge/Java-25-E76F00?style=for-the-badge">
 <img src="https://img.shields.io/badge/Paper-API-2D9CDB?style=for-the-badge">
-<img src="https://img.shields.io/badge/Version-v1.12.0-blue?style=for-the-badge">
+<img src="https://img.shields.io/badge/Version-v2.0.0-blue?style=for-the-badge">
 <img src="https://img.shields.io/badge/Status-Released-success?style=for-the-badge">
 <img src="https://img.shields.io/badge/Build-Maven-C71A36?style=for-the-badge">
 <img src="https://img.shields.io/badge/Organization-SpectroDinner%E2%84%A2-8A2BE2?style=for-the-badge">
@@ -67,7 +67,7 @@ A project by **SpectroDinner™**
 
 **TimeEconomyPlugin** is a custom Minecraft plugin developed by **SpectroDinner DEV**, the software development branch of **SpectroDinner™**.
 
-The project is built using **Java 21** and **Paper API**, focusing on creating a modular gameplay ecosystem with custom systems, scalable architecture and maintainable code.
+The project is built using **Java 25** and **Paper API**, focusing on creating a modular gameplay ecosystem with custom systems, scalable architecture and maintainable code.
 
 Unlike traditional Minecraft server setups based on many unrelated plugins, TimeEconomyPlugin aims to provide an integrated framework where different gameplay systems work together while maintaining performance, flexibility and future expansion possibilities.
 
@@ -155,7 +155,7 @@ Features that do not meet these principles are redesigned or removed.
 | Property | Value |
 |-----------|-------|
 | 🎮 Platform | Minecraft |
-| ☕ Language | Java 21 |
+| ☕ Language | Java 25 |
 | 🔧 Server API | Paper API 1.21.11+ |
 | 🌉 Compatibility | Java Edition, Bedrock (Geyser/Floodgate), Offline Mode |
 | 📦 Build Tool | Maven |
@@ -163,7 +163,7 @@ Features that do not meet these principles are redesigned or removed.
 | 📂 Repository | Public |
 | 🏢 Organization | SpectroDinner™ |
 | 💻 Development Branch | SpectroDinner DEV |
-| 📌 Current Version | v1.12.0 |
+| 📌 Current Version | v2.0.0 |
 | 🔄 Status | Released |
 | 📜 License | SpectroDinner Public Source License |
 
@@ -175,7 +175,7 @@ Current project overview:
 
 | Metric | Value |
 |--------|-------|
-| ☕ Java Version | 21 |
+| ☕ Java Version | 25 |
 | 🎮 Minecraft Version | 1.21.11+ |
 | 🔧 API | Paper |
 | 📦 Build System | Maven |
@@ -194,7 +194,7 @@ TimeEconomyPlugin requires the following environment.
 
 | Dependency | Purpose |
 |------------|---------|
-| ☕ Java 21+ | Runtime environment |
+| ☕ Java 25 | Runtime environment |
 | 🎮 Minecraft 1.21.11+ | Supported Minecraft version |
 | 🔧 Paper Server | Required server software |
 | 👥 Citizens | NPC management and core features |
@@ -363,9 +363,9 @@ The current version of TimeEconomyPlugin includes multiple gameplay and manageme
 # 📦 Current Release
 
 ```text
-Version: v1.12.0
+Version: v2.0.0
 Minecraft: 1.21.11+
-Java: 21
+Java: 25
 API: Paper
 Build Tool: Maven
 Storage: YAML
@@ -638,7 +638,7 @@ TimeEconomyPlugin/
 
 Before installing TimeEconomyPlugin, make sure your server meets these requirements:
 
-- ☕ Java 21+
+- ☕ Java 25
 - 🎮 Minecraft 1.21.11+
 - 🔧 Paper Server
 - 📦 TimeEconomyPlugin release file
@@ -823,7 +823,7 @@ Current supported environment:
 
 - Minecraft 1.21.11+
 - Paper API
-- Java 21
+- Java 25
 
 </details>
 
@@ -873,7 +873,7 @@ The project continues evolving through updates developed by **SpectroDinner DEV*
 
 | Version | Status | Highlights |
 |:------:|:------:|-------------|
-| 🚀 v1.12.0 | ✅ Released | PreVoid Update II |
+| 🚀 v2.0.0 | ✅ Released | The Void Update |
 | 🔮 Future Versions | 📅 Planned | New gameplay and architecture improvements |
 
 ---
