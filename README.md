@@ -12,26 +12,29 @@ Developed by **SpectroDinner DEV**
 
 A project by **SpectroDinner™**
 
-> *A modular Minecraft gameplay ecosystem built with Java 25 and Paper API.*
+> *A modular Minecraft gameplay ecosystem where playtime is the currency. Built with Java 25 and Paper API.*
 
 <br>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=23&pause=1800&color=58A6FF&center=true&vCenter=true&width=1000&lines=Minecraft+Plugin+Development;Built+with+Paper+API;Custom+Gameplay+Systems;Modular+Architecture;SpectroDinner+DEV">
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=23&pause=1800&color=58A6FF&center=true&vCenter=true&width=1000&lines=A+day+has+24+hours.+You+get+3.;v2.0.0+%E2%80%94+The+Void+Update;Built+with+Paper+API;Modular+Architecture;SpectroDinner+DEV" alt="A day has 24 hours. You get 3.">
 
 <br>
 
-<img src="https://img.shields.io/badge/Minecraft-1.21.11+-5CB85C?style=for-the-badge">
-<img src="https://img.shields.io/badge/Java-25-E76F00?style=for-the-badge">
-<img src="https://img.shields.io/badge/Paper-API-2D9CDB?style=for-the-badge">
-<img src="https://img.shields.io/badge/Version-v2.0.0-blue?style=for-the-badge">
-<img src="https://img.shields.io/badge/Status-Released-success?style=for-the-badge">
-<img src="https://img.shields.io/badge/Build-Maven-C71A36?style=for-the-badge">
-<img src="https://img.shields.io/badge/Organization-SpectroDinner%E2%84%A2-8A2BE2?style=for-the-badge">
+<img src="https://img.shields.io/badge/Minecraft-26.1.2+-5CB85C?style=for-the-badge" alt="Minecraft 26.1.2 or newer">
+<img src="https://img.shields.io/badge/Java-25-E76F00?style=for-the-badge" alt="Java 25">
+<img src="https://img.shields.io/badge/Paper-API-2D9CDB?style=for-the-badge" alt="Paper API">
+<img src="https://img.shields.io/badge/Version-v2.0.0-blue?style=for-the-badge" alt="Version 2.0.0">
+<img src="https://img.shields.io/badge/Status-Released-success?style=for-the-badge" alt="Released">
+<img src="https://img.shields.io/badge/Build-Maven-C71A36?style=for-the-badge" alt="Maven">
+<img src="https://img.shields.io/badge/License-SPSL-8A2BE2?style=for-the-badge" alt="SPSL license">
 
 <br><br>
 
-<a href="https://github.com/Elmoderador/TimeEconomyPlugin">
-<img src="https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github">
+<a href="https://github.com/Elmoderador/TimeEconomyPlugin/releases">
+<img src="https://img.shields.io/badge/GitHub-Releases-181717?style=for-the-badge&logo=github" alt="GitHub Releases">
+</a>
+<a href="https://modrinth.com/plugin/timeeconomyplugin">
+<img src="https://img.shields.io/badge/Modrinth-Download-00AF5C?style=for-the-badge&logo=modrinth&logoColor=white" alt="Modrinth">
 </a>
 
 </div>
@@ -40,113 +43,43 @@ A project by **SpectroDinner™**
 
 # 📖 Table of Contents
 
-- 📖 About
-- 🏢 About SpectroDinner™
-- 🎯 Project Goals
-- ⭐ Project Philosophy
-- 📊 Technical Overview
-- 📈 Project Statistics
-- 🧩 Core Systems
-- ✨ Features
-- 📦 Releases
-- 🗺️ Roadmap
-- 🏗️ Architecture
-- 📂 Repository Structure
-- 🛠️ Installation
-- 🏗️ Building From Source
-- 🤝 Contributing
-- 🐞 Bug Reports
-- 💡 Feature Suggestions
-- 🔐 Security
-- ❓ FAQ
-- 📜 License
+- [📖 About](#-about)
+- [⭐ Project Philosophy](#-project-philosophy)
+- [📊 Technical Overview](#-technical-overview)
+- [📋 Requirements](#-requirements)
+- [🧩 Core Systems](#-core-systems)
+- [🛠️ Installation](#%EF%B8%8F-installation)
+- [⚙️ Configuration](#%EF%B8%8F-configuration)
+- [🏗️ Architecture](#%EF%B8%8F-architecture)
+- [📂 Project Structure](#-project-structure)
+- [🔨 Building From Source](#-building-from-source)
+- [📦 Releases and Versioning](#-releases-and-versioning)
+- [🤝 Contributing](#-contributing)
+- [🔐 Security](#-security)
+- [❓ FAQ](#-faq)
+- [❤️ Credits](#%EF%B8%8F-credits)
+- [📜 License](#-license)
 
 ---
 
 # 📖 About
 
-**TimeEconomyPlugin** is a custom Minecraft plugin developed by **SpectroDinner DEV**, the software development branch of **SpectroDinner™**.
+**TimeEconomyPlugin** is a Paper plugin where **playtime is the currency**. Every player has 3 hours per day. When they run out, the player is out until midnight. Banks, debts, jobs, an auction house, classes, clans and a whole second world are built on top of that one rule.
 
-The project is built using **Java 25** and **Paper API**, focusing on creating a modular gameplay ecosystem with custom systems, scalable architecture and maintainable code.
+Instead of combining many unrelated plugins, TimeEconomyPlugin keeps its gameplay systems in one codebase, so they share the same player data, menus, languages and rules.
 
-Unlike traditional Minecraft server setups based on many unrelated plugins, TimeEconomyPlugin aims to provide an integrated framework where different gameplay systems work together while maintaining performance, flexibility and future expansion possibilities.
+It is developed by **SpectroDinner DEV**, the software development branch of **SpectroDinner™**.
 
-Current development focuses on creating reliable systems that improve Minecraft server experiences while keeping clean architecture and professional software practices.
-
----
-
-# 🏢 About SpectroDinner™
-
-**SpectroDinner™** is the organization behind TimeEconomyPlugin.
-
-Development is performed through **SpectroDinner DEV**, the development division focused on creating software projects, experimenting with new technologies and building custom systems.
-
-## Main Objectives
-
-- 🏗️ Create high-quality software projects.
-- 🧩 Design modular and scalable architectures.
-- 📚 Maintain clear documentation.
-- 🌍 Share knowledge through open-source development.
-- ⚡ Improve software quality through continuous iteration.
-
-SpectroDinner™ focuses on combining creativity, technology and engineering to create long-term projects.
-
----
-
-# 🎯 Project Goals
-
-TimeEconomyPlugin was created with several long-term objectives:
-
-- ⏳ Create meaningful progression systems.
-- ⚔️ Introduce custom gameplay mechanics.
-- 🧩 Develop reusable plugin architecture.
-- 📈 Improve Minecraft server experiences.
-- 📚 Maintain professional documentation.
-- ⚡ Prioritize stability and performance.
-- 🔄 Prepare systems for future expansion.
-
-Every system is designed with future compatibility and maintainability in mind.
+> [!NOTE]
+> This page is the technical side of the project. For a player and server owner overview, see the [Modrinth page](https://modrinth.com/plugin/timeeconomyplugin). For what changed in this version, see the [release notes](https://github.com/Elmoderador/TimeEconomyPlugin/releases).
 
 ---
 
 # ⭐ Project Philosophy
 
-Every feature added to TimeEconomyPlugin follows three main principles.
-
----
-
-## 🎮 Gameplay First
-
-Features should improve the player experience without adding unnecessary complexity.
-
-Systems should feel natural inside Minecraft instead of feeling like external additions.
-
----
-
-## ⚖️ Balance Matters
-
-Powerful mechanics should always include:
-
-- Progression.
-- Limitations.
-- Meaningful decisions.
-- Fair gameplay.
-
-The objective is creating interesting mechanics, not simply increasing power.
-
----
-
-## 🛠️ Quality & Maintainability
-
-The project prioritizes:
-
-- Clean code.
-- Modular design.
-- Reusable components.
-- Clear documentation.
-- Future scalability.
-
-Features that do not meet these principles are redesigned or removed.
+- 🎮 **Gameplay first.** Systems should feel natural inside Minecraft, not like something bolted on.
+- ⚖️ **Balance matters.** Power always comes with progression, limits and a cost. The goal is interesting mechanics, not bigger numbers.
+- 🛠️ **Quality and maintainability.** Clean code, modular design, clear documentation. What doesn't meet that is redesigned or removed.
 
 ---
 
@@ -154,817 +87,342 @@ Features that do not meet these principles are redesigned or removed.
 
 | Property | Value |
 |-----------|-------|
-| 🎮 Platform | Minecraft |
-| ☕ Language | Java 25 |
-| 🔧 Server API | Paper API 1.21.11+ |
-| 🌉 Compatibility | Java Edition, Bedrock (Geyser/Floodgate), Offline Mode |
-| 📦 Build Tool | Maven |
-| 🗄️ Storage | YAML Configuration |
-| 📂 Repository | Public |
-| 🏢 Organization | SpectroDinner™ |
-| 💻 Development Branch | SpectroDinner DEV |
-| 📌 Current Version | v2.0.0 |
-| 🔄 Status | Released |
+| 📌 Current version | v2.0.0 — The Void Update |
+| 🎮 Minecraft | 26.1.2+ (`api-version: 26.1`) |
+| 🔧 Server API | Paper API |
+| ☕ Java | 25 to run and to build (bytecode level 21) |
+| 📦 Build tool | Maven, one parent POM for Paper and Velocity |
+| 🗄️ Storage | YAML, written atomically. No database |
+| 🔌 Required dependencies | None |
+| 🌉 Compatibility | Java Edition, Bedrock (Geyser/Floodgate), offline mode |
+| 🌍 Languages | 5: Spanish, English, Basque, Swedish and German |
+| 📝 Localization keys | 1,900+ per language |
+| 📂 Java files | 370+ in the plugin |
+| ⌨️ Commands | 62 |
 | 📜 License | SpectroDinner Public Source License |
-
----
-
-# 📈 Project Statistics
-
-Current project overview:
-
-| Metric | Value |
-|--------|-------|
-| ☕ Java Version | 25 |
-| 🎮 Minecraft Version | 1.21.11+ |
-| 🔧 API | Paper |
-| 📦 Build System | Maven |
-| 🌍 Languages | 5 |
-| 📝 Localization Keys | 600+ |
-| 📂 Java Files | 130+ |
-| 🏢 Organization | SpectroDinner™ |
 
 ---
 
 # 📋 Requirements
 
-TimeEconomyPlugin requires the following environment.
-
-## Required
-
-| Dependency | Purpose |
+| Required | Version |
 |------------|---------|
-| ☕ Java 25 | Runtime environment |
-| 🎮 Minecraft 1.21.11+ | Supported Minecraft version |
-| 🔧 Paper Server | Required server software |
-| 👥 Citizens | NPC management and core features |
+| 🔧 Paper | 26.1.2 or newer |
+| ☕ Java | 25 |
 
 > [!IMPORTANT]
-> Citizens is currently required.
+> v2.0.0 does not load on Minecraft 1.21.x servers.
 >
-> TimeEconomyPlugin depends on Citizens for multiple internal systems and will not operate correctly without it.
+> **Citizens is no longer required.** It is now an optional integration.
 
----
+## Optional integrations
 
-## Recommended
+All of them are detected at startup. If one is missing, the plugin uses its own fallback.
 
-The following plugins are optional but recommended.
+| Plugin | Purpose | Without it |
+|--------|---------|------------|
+| 👥 Citizens | Player-like service NPCs and the class cinematic | Villagers and a simpler animation |
+| 🌉 Geyser / 🔑 Floodgate | Bedrock players and their authentication | Java Edition only |
+| 🔄 ViaVersion / ViaBackwards / ViaRewind | Other client versions | Only the server's own version |
+| 🔧 Velocity | Hybrid premium and non-premium login, by adding the same jar to the proxy (3.5.1 or newer) | Standard login |
 
-| Plugin | Purpose |
-|--------|---------|
-| 🌉 Geyser | Bedrock Edition compatibility |
-| 🔑 Floodgate | Bedrock authentication |
-| 🔄 ViaVersion | Cross-version support |
-| ⏪ ViaBackwards | Older client support |
-| ⏮️ ViaRewind | Legacy version support |
-| 🔧 Velocity | Server proxy and network connection |
-
----
-
-## Compatibility
-
-| Platform | Status |
-|----------|:------:|
-| Java Edition | ✅ Fully Supported |
-| Bedrock Edition (Geyser + Floodgate) | ✅ Supported |
-| Offline Mode | ✅ Supported |
+> [!TIP]
+> Citizens builds are tied to a Minecraft version. Use one that supports yours: for 26.1.2, that is a 2.0.44 build with `v26_1_R1` support.
 
 ---
 
 # 🧩 Core Systems
 
-TimeEconomyPlugin is built around multiple interconnected systems designed to expand Minecraft gameplay while maintaining clean architecture, performance and scalability.
-
-Each module is developed independently while remaining integrated into the main plugin ecosystem.
-
----
-
-# ⏳ Time Economy System
-
-The core progression system of TimeEconomyPlugin.
-
-It introduces a custom time-based progression system designed to reward player activity while allowing servers to control progression speed.
-
-## Features
-
-- ⏳ Time-based progression.
-- 📈 Player activity tracking.
-- ⚖️ Configurable progression limits.
-- 🔄 Automatic time management.
-- 🗄️ Persistent player data.
-
----
-
-# ⚔️ Player Classes
-
-A custom class framework designed to provide different gameplay styles.
-
-Each class is created with unique mechanics, balancing considerations and future progression possibilities.
-
-## Features
-
-- ⚔️ Custom player roles.
-- ✨ Unique class mechanics.
-- ⚖️ Balanced strengths and weaknesses.
-- 📈 Future progression support.
-- 🎮 Different gameplay approaches.
-
----
-
-# 🗡️ Legendary Weapons
-
-Custom weapons designed to introduce mechanics beyond standard Minecraft equipment.
-
-Each weapon has its own identity, abilities and balancing philosophy.
-
-## Features
-
-- 🗡️ Custom weapon behaviour.
-- ⚡ Special abilities.
-- 📜 Custom lore.
-- 📈 Upgrade possibilities.
-- ⚖️ Balance-focused design.
-
----
-
-# 🏰 Clan System
-
-A management system designed to organize players and communities.
-
-It provides tools for creating groups while maintaining integration possibilities with external services.
-
-## Features
-
-- 🏰 Clan creation.
-- 👥 Player invitations.
-- 🎨 Custom clan settings.
-- 🤖 Discord integration support.
-- ⚙️ Configurable limitations.
-
----
-
-# 🔐 Authentication System
-
-A lightweight authentication system designed to provide additional account protection.
-
-## Features
-
-- 🔒 Player registration.
-- 🔑 Login system.
-- 🛡️ Secure data handling.
-- ⚙️ Configurable authentication settings.
-- 🗄️ Persistent account storage.
-
----
-
-# 🤖 Discord Integration
-
-A connection layer between Minecraft servers and Discord communities.
-
-## Features
-
-- 🔗 Minecraft ↔ Discord communication.
-- 👥 Community management support.
-- 📡 Event synchronization.
-- ⚙️ External service integration.
-
----
-
-# 🌐 REST Integration
-
-An external communication system designed for future integrations.
-
-## Features
-
-- 🌍 HTTP communication.
-- 🔌 External applications support.
-- 📊 Data exchange.
-- 🧩 Expansion possibilities.
-
----
-
-# ✨ Features
-
-The current version of TimeEconomyPlugin includes multiple gameplay and management systems.
-
-| Feature | Status | Description |
-|---------|:------:|-------------|
-| ⏳ Time Economy | 🟢 Developing | Core progression and time management system. |
-| ⚔️ Player Classes | 🟢 Developing | Custom gameplay classes. |
-| 🗡️ Legendary Weapons | 🟢 Developing | Custom weapons and abilities. |
-| 🏰 Clan System | ✅ Released | Player organization system. |
-| 🔐 Authentication | ✅ Released | Registration and login protection. |
-| 🤖 Discord Integration | 🟢 Developing | Minecraft and Discord communication. |
-| 🌐 REST Integration | 🟢 Developing | External communication layer. |
-| 📚 Documentation | 🟡 Improving | Expanding project documentation. |
-
----
-
-# 📦 Current Release
-
-```text
-Version: v2.0.0
-Minecraft: 1.21.11+
-Java: 25
-API: Paper
-Build Tool: Maven
-Storage: YAML
-Organization: SpectroDinner™
-Development Branch: SpectroDinner DEV
-Status: Released
-```
-
----
-
-# 🧩 Core Systems
-
-TimeEconomyPlugin is built as a collection of modular systems designed to work together inside a unified Minecraft ecosystem.
-
-Each system is developed independently while maintaining compatibility with the main plugin architecture.
-
----
-
-# ⏳ Time Economy System
-
-The main progression system of TimeEconomyPlugin.
-
-It introduces a custom time-based progression system designed to reward player activity while maintaining configurable limits.
-
-## Features
-
-- ⏳ Time-based progression.
-- 📈 Player activity tracking.
-- ⚙️ Configurable gameplay limits.
-- 🔄 Automatic time management.
-- 🗄️ Persistent player data.
-
-The system provides controlled progression while keeping compatibility with traditional Minecraft gameplay.
-
----
-
-# ⚔️ Player Classes
-
-A custom class system designed to introduce different gameplay styles.
-
-Each class provides unique mechanics, advantages and limitations.
-
-## Features
-
-- ⚔️ Custom player roles.
-- ✨ Unique class mechanics.
-- ⚖️ Balanced strengths and weaknesses.
-- 📈 Progression possibilities.
-- 🎮 Different playstyles.
-
-The objective is to create meaningful choices instead of simple upgrades.
-
----
-
-# 🗡️ Legendary Weapons
-
-Custom weapons designed to introduce mechanics beyond normal Minecraft equipment.
-
-Each Legendary Weapon has its own identity, abilities and progression.
-
-## Features
-
-- 🗡️ Custom weapon behaviour.
-- ⚡ Special abilities.
-- 📜 Custom lore.
-- 📈 Upgrade possibilities.
-- ⚖️ Balance-focused mechanics.
-
-Legendary Weapons are designed as unique gameplay elements rather than simple stronger items.
-
----
-
-# 🏰 Clan System
-
-A management system designed to organize players and communities.
-
-## Features
-
-- 🏰 Clan creation.
-- 👥 Player invitations.
-- 🎨 Custom clan settings.
-- ⚙️ Configurable limitations.
-- 🤖 Discord integration support.
-
-The system allows servers to create organized player communities.
-
----
-
-# 🔐 Authentication System
-
-A lightweight authentication system designed to provide additional account protection.
-
-## Features
-
-- 🔒 Player registration.
-- 🔑 Login system.
-- 🛡️ Secure password handling.
-- ⚙️ Configurable authentication options.
-- 🗄️ Persistent authentication data.
-
----
-
-# 🤖 Discord Integration
-
-A bridge between Minecraft servers and Discord communities.
-
-## Features
-
-- 🔗 Minecraft ↔ Discord communication.
-- 👥 Community management support.
-- 📡 Event synchronization.
-- ⚙️ External service integration.
-
----
-
-# 🌐 REST Integration
-
-An external communication layer prepared for future integrations.
-
-## Features
-
-- 🌍 HTTP communication.
-- 🔌 External application support.
-- 📊 Data exchange.
-- 🧩 Future expansion possibilities.
-
----
-
-# ✨ Features
-
-Current TimeEconomyPlugin features:
-
-| Feature | Status | Description |
-|---------|:------:|-------------|
-| ⏳ Time Economy | 🟢 Developing | Core progression and economy foundation. |
-| ⚔️ Player Classes | 🟢 Developing | Custom gameplay classes. |
-| 🗡️ Legendary Weapons | 🟢 Developing | Custom weapons and abilities. |
-| 🏰 Clan System | ✅ Released | Clan management system. |
-| 🔐 Authentication | ✅ Released | Player registration and login system. |
-| 🤖 Discord Integration | 🟢 Developing | Minecraft and Discord connection. |
-| 🌐 REST Integration | 🟢 Developing | External communication system. |
-| 📚 Documentation | 🟡 Improving | Expanding technical documentation. |
-
----
-
-# 📈 Development Status
+| System | What it includes | Main entry points |
+|---------|------|-------------|
+| ⏳ **Time economy** | Daily budget, bank, debts, auction house, Time Shop, kits, time chests, flight passes | `/tiempo`, `/ah`, `/shop`, `/kit` |
+| 📈 **Progression** | Jobs, contracts, achievements, titles, challenges, mastery, prestige, streaks, seasons | `/work`, `/contracts`, `/challenges`, `/mastery`, `/prestige` |
+| ⚔️ **Classes** | Six classes, two perks and two drawbacks each, one exclusive perk per class | `/clase` |
+| 🌌 **The Void** | Second world, Altar, thirteen bosses, Atlas, Forge, relics, rifts and pulses | `/void` |
+| ⏱️ **Endgame** | Clock Challenge, Armory of the Twelve Hours, Minutemen | `/void reto`, `/void arsenal`, `/void minutero` |
+| 🗡️ **Gear** | Legendary Spear, Void Spear, Void Armor and the weapons of the guardians | `/void forja`, `/claim` |
+| 🕯️ **Server memory** | The Path (tutorial), Time Capsules, the Chronicle | `/camino`, `/capsula`, `/cronica` |
+| 🏰 **Community** | Clans, clan chat, reputation, profiles, events, suggestions | `/clan`, `/profile`, `/event`, `/suggest` |
+| 🧭 **Travel** | Homes, warps, teleport requests, multiple worlds | `/home`, `/warp`, `/tpa`, `/mundo` |
+| 🛡️ **Staff** | Staff mode, vanish, sanctions, history, trust levels | `/staff`, `/trust`, `/setup` |
+| 🔐 **Authentication** | Register and login for offline mode, automatic bypass for verified accounts | `/register`, `/login` |
+| 🤖 **Discord and REST** | HTTP bridge, webhook events and a standalone bot | `bridge.yml` |
+
+`/menu` opens the main menu, from which almost everything can be reached.
+
+## Development status
 
 | Component | Status |
 |-----------|:------:|
-| Plugin Core | ✅ Stable |
-| Time Economy System | 🟢 Developing |
-| Player Classes | 🟢 Developing |
-| Legendary Weapons | 🟢 Developing |
-| Clan System | ✅ Released |
-| Authentication System | ✅ Released |
-| Discord Integration | 🟢 Developing |
-| REST Integration | 🟢 Developing |
+| Plugin core, economy, classes and gear | ✅ Released |
+| The Void | ✅ Released |
+| Clans, authentication and staff tools | ✅ Released |
+| Discord bot and REST bridge | ✅ Released |
+| Balance of the new bosses | 🟡 Looking for feedback |
+| Basque, Swedish and German translations | 🟡 Need a native review |
 | Documentation | 🟡 Improving |
-| Future Systems | 📅 Planned |
-
----
-
-# 📦 Releases
-
-Each public release of TimeEconomyPlugin includes:
-
-- 📦 Compiled plugin `.jar`.
-- 📄 Complete changelog.
-- 🐞 Bug fixes.
-- ✨ New features.
-- 📚 Documentation updates.
-- ⚡ Performance improvements.
-
-Releases are published through GitHub when a stable version is available.
-
----
-
-# 🔢 Versioning
-
-TimeEconomyPlugin follows **Semantic Versioning**.
-
-Format:
-
-```text
-MAJOR.MINOR.PATCH
-```
-
-Example:
-
-```text
-vX.Y.Z
-│ │ │
-│ │ └── Patch: Bug fixes and small improvements
-│ └──── Minor: New features and gameplay systems
-└────── Major: Large architectural changes
-```
-
----
-
-# 🏗️ Architecture Overview
-
-TimeEconomyPlugin follows a modular architecture designed to keep systems separated, maintainable and scalable.
-
-Each module has its own responsibility while communicating with the main plugin core.
-
-```text
-                    Minecraft Server
-                           │
-                           ▼
-                      Paper API
-                           │
-                           ▼
-                 TimeEconomyPlugin Core
-                           │
-        ┌──────────────────┼──────────────────┐
-        │                  │                  │
-        ▼                  ▼                  ▼
-    Gameplay          Management          Integration
-        │                  │                  │
-        ▼                  ▼                  ▼
-   Classes             Clans            Discord
-   Weapons             Auth             REST API
-   Economy             Trust
-```
-
-The architecture focuses on:
-
-- 🧩 Modular components.
-- ⚡ Performance optimization.
-- 📚 Maintainable code.
-- 🔄 Future expansion.
-- 🛠️ Clean separation of systems.
-
----
-
-# 📂 Repository Structure
-
-```text
-TimeEconomyPlugin/
-│
-├── assets/
-│   ├── banner.png
-│   ├── logo.png
-│   └── screenshots/
-│
-├── docs/
-│   ├── wiki.md
-│   ├── classes.md
-│   ├── weapons.md
-│   ├── clans.md
-│   └── faq.md
-│
-├── src/
-│   └── main/
-│       ├── java/
-│       └── resources/
-│
-├── pom.xml
-│
-├── README.md
-│
-└── LICENSE
-```
 
 ---
 
 # 🛠️ Installation
 
-## Requirements
+1. Download `TimeEconomy.jar` from the [latest release](https://github.com/Elmoderador/TimeEconomyPlugin/releases).
+2. Place it inside your server's `plugins` folder and start the server.
+3. Set the server language in `plugins/TimeEconomy/config.yml`. The default is Spanish (`es_es`). For English, use `idioma: en_US`.
+4. Type `/void` once to create the Void world. Expect a pause of about two seconds, only that time.
 
-Before installing TimeEconomyPlugin, make sure your server meets these requirements:
+| Release file | Where it goes |
+|---|---|
+| `TimeEconomy.jar` | `plugins/` of your Paper server. Optionally, also `plugins/` of your Velocity proxy |
+| `TimeEconomy-v2.0.0.zip` | Full source, Discord bot and compiled jars |
 
-- ☕ Java 25
-- 🎮 Minecraft 1.21.11+
-- 🔧 Paper Server
-- 📦 TimeEconomyPlugin release file
-- 👥 Citizens plugin
+**One jar, two platforms.** Paper reads `plugin.yml` and Velocity reads `velocity-plugin.json`, so each one starts only its own part. If you had `TimeEconomy-Velocity.jar` on your proxy, delete it before adding `TimeEconomy.jar`. Your config is kept.
 
----
-
-## Installation Steps
-
-1. Download the latest release from GitHub.
-2. Place the `.jar` file inside your server's `plugins` folder.
-3. Start or restart your Minecraft server.
-4. Configure the plugin if required.
-5. Enjoy TimeEconomyPlugin.
+> [!WARNING]
+> **Updating from an older version?** Stop the server and back up your worlds and `plugins/TimeEconomy` first. Existing config files are kept: new content is added once, without overwriting your changes.
 
 ---
 
-# 🏗️ Building From Source
+# ⚙️ Configuration
 
-Developers can build TimeEconomyPlugin using Maven.
+Every system has its own commented file in `plugins/TimeEconomy/`. These are the ones you will probably open first:
+
+| File | Controls |
+|---|---|
+| `config.yml` | Language, homes, auction house, accessibility, premium login |
+| `voidgate.yml` | Cost of crossing into the Void and how fast time runs inside |
+| `voidbosses.yml` | The bosses. Edit one, or add your own |
+| `voidforge.yml` | Forge recipes |
+| `shop.yml`, `kits.yml`, `chests.yml` | Economy content |
+| `work.yml`, `contracts.yml`, `challenges.yml` | Ways to earn |
+| `disenos.yml` | Resource pack |
+| `bridge.yml` | REST bridge and Discord webhook |
+| `lang/` | Every text in the plugin |
+
+## Network ports
+
+| Port | Used by | Default |
+|---|---|---|
+| `8150` TCP | Resource pack server. Players must be able to reach it | Off. Toggle it with `/void admin disenos` |
+| `8787` TCP | REST bridge | Off, and bound to `127.0.0.1` when enabled |
+
+You can also host the resource pack yourself and set its URL in `disenos.yml`.
 
 ---
 
-## Clone Repository
+# 🏗️ Architecture
 
-```bash
-git clone https://github.com/Elmoderador/TimeEconomyPlugin.git
+```text
+                      Minecraft Server
+                             │
+                         Paper API
+                             │
+                  TimeEconomyPlugin (core)
+      profiles · platforms · storage · skins · languages
+                             │
+      ┌───────────────┬──────┴────────┬────────────────┐
+      ▼               ▼               ▼                ▼
+   Economy        Progression      The Void       Management
+   Bank           Jobs             Altar          Clans
+   Auctions       Contracts        Bosses         Staff
+   Time Shop      Challenges       Atlas          Trust
+   Classes        Prestige         Forge          Authentication
+                             │
+                             ▼
+                    REST bridge (:8787)
+                             │
+                             ▼
+              Discord bot (separate process)
+```
+
+- **`core`** holds everything shared: player profiles, Java/Bedrock detection, storage and compatibility between versions.
+- **Optional plugins stay optional.** If one of them is missing, that integration is reported as unavailable instead of breaking the startup.
+- **Bosses are data.** They are defined in YAML, and their bodies are vanilla display entities, so clients don't need anything installed.
+- **Safe writes.** Data files are written aside and swapped in one go. An unreadable file is backed up instead of overwritten.
+- **The Discord bot is independent.** It shares no code or files with the plugin, and can run on another machine.
+
+## REST bridge
+
+Disabled by default. Enable it in `bridge.yml`. A token is generated on first start, and every request must send it in the `X-TimeEconomy-Token` header.
+
+| Endpoint | Returns |
+|---|---|
+| `/api/estado` | Server status |
+| `/api/jugador` | A player's time, class, clan and platform |
+| `/api/leaderboard` | Player and clan rankings |
+| `/api/void` | Altar, guardians and portal |
+| `POST /api/admin/tiempo` | Adds or removes time |
+
+> [!CAUTION]
+> Treat the token like a password, and don't expose the bridge port to the internet.
+
+---
+
+# 📂 Project Structure
+
+This is the layout of the source included in `TimeEconomy-v2.0.0.zip`:
+
+```text
+TimeEconomy-v2.0.0/
+│
+├── pom.xml                     Parent POM: builds Paper + Velocity
+├── CHANGELOG.md                Full list of changes (Spanish)
+├── LORE.md                     The whole story. Full of spoilers!
+│
+├── TimeEconomyPlugin/          Paper plugin
+│   └── src/main/
+│       ├── java/
+│       └── resources/          plugin.yml, languages, resource pack
+│
+├── TimeEconomyVelocity/        Velocity side, bundled into TimeEconomy.jar
+├── TimeEconomyDiscordBot/      Discord bot (separate Maven project)
+└── TimeEconomyResourcePack/    Python scripts that generate the pack
 ```
 
 ---
 
-## Enter Project Directory
+# 🔨 Building From Source
+
+You need **JDK 25** and **Maven**.
+
+1. Download and extract `TimeEconomy-v2.0.0.zip` from the [latest release](https://github.com/Elmoderador/TimeEconomyPlugin/releases).
+2. Build everything with a single command:
 
 ```bash
-cd TimeEconomyPlugin
-```
-
----
-
-## Build Plugin
-
-```bash
+cd TimeEconomy-v2.0.0
 mvn clean package
 ```
 
-The generated `.jar` file will be located inside:
+The result, for both Paper and Velocity, is:
 
 ```text
-target/
+TimeEconomyPlugin/target/TimeEconomy.jar
+```
+
+The Discord bot is built on its own:
+
+```bash
+cd TimeEconomyDiscordBot
+mvn clean package
 ```
 
 ---
 
-# 📈 Development Workflow
+# 📦 Releases and Versioning
 
-TimeEconomyPlugin follows a structured development process.
+Releases are published on [GitHub](https://github.com/Elmoderador/TimeEconomyPlugin/releases), with the compiled jar, the source and the release notes.
 
-```text
-Idea
- │
- ▼
-Planning
- │
- ▼
-Design
- │
- ▼
-Development
- │
- ▼
-Testing
- │
- ▼
-Release
- │
- ▼
-Continuous Improvement
-```
+Version numbers use the `MAJOR.MINOR.PATCH` format:
 
-Each update is designed, implemented, reviewed and tested before release.
+- **Major:** large updates that change the game.
+- **Minor:** new features and gameplay systems.
+- **Patch:** bug fixes and small improvements.
+
+| Version | Status | Highlights |
+|:------:|:------:|-------------|
+| 🚀 v2.0.0 | ✅ Released | The Void Update |
+| 🔮 Future versions | 📅 Planned | New gameplay and architecture improvements |
 
 ---
 
 # 🤝 Contributing
 
-Contributions are welcome.
+Contributions are welcome: bug reports, ideas, translations, documentation, testing and pull requests.
 
-Developers can contribute through:
+**Reporting a bug?** Search the [existing issues](https://github.com/Elmoderador/TimeEconomyPlugin/issues) first, then include:
 
-- 🐞 Bug reports.
-- 💡 Feature suggestions.
-- 🔀 Pull Requests.
-- 📚 Documentation improvements.
-- 🧪 Testing.
+- Steps to reproduce it.
+- Your Paper, Java and TimeEconomy versions.
+- Other plugins installed.
+- The relevant part of `logs/latest.log`. Remove IP addresses and tokens before posting it.
 
----
+**Sending code?** Respect the existing architecture, keep it simple, and don't add dependencies without discussing it first.
 
-## Contribution Standards
+**Most useful right now:**
 
-All contributions should follow these principles:
-
-- Clean code.
-- Proper documentation.
-- Respect existing architecture.
-- Maintain compatibility.
-- Avoid unnecessary complexity.
-
----
-
-# 🐞 Bug Reports
-
-Before creating an issue:
-
-- Search existing issues.
-- Verify the problem.
-- Provide reproduction steps.
-- Include logs when possible.
-- Explain your environment.
-
-A detailed report helps problems get solved faster.
-
----
-
-# 💡 Feature Suggestions
-
-Suggestions are appreciated.
-
-Useful suggestions include:
-
-- ⚔️ New gameplay mechanics.
-- 🧩 System improvements.
-- ⚡ Performance optimizations.
-- 📚 Documentation improvements.
-- 🔧 Developer experience improvements.
+- ⚔️ Feedback on boss difficulty. They were tested mostly with simulated players.
+- 🌍 Reviews of the Basque, Swedish and German texts by native speakers.
 
 ---
 
 # 🔐 Security
 
-Security is an important part of TimeEconomyPlugin development.
+If you discover a vulnerability, ⚠️ **please don't publish the details in a public issue.**
 
-If you discover a security vulnerability:
-
-⚠️ **Do not publish sensitive information immediately.**
-
-Instead:
-
-1. Report the issue privately.
-2. Provide reproduction details.
-3. Allow time for investigation and resolution.
+1. Report it privately.
+2. Explain how to reproduce it.
+3. Allow time for it to be investigated and fixed.
 
 Security reports are handled with priority.
 
 ---
 
-# ❓ Frequently Asked Questions
+# ❓ FAQ
 
 <details>
-
-<summary><b>What is TimeEconomyPlugin?</b></summary>
-
-TimeEconomyPlugin is a Minecraft plugin created by **SpectroDinner™** and developed under **SpectroDinner DEV**.
-
-It provides custom gameplay systems including:
-
-- ⏳ Time Economy.
-- ⚔️ Player Classes.
-- 🗡️ Legendary Weapons.
-- 🏰 Clan Management.
-- 🔐 Authentication.
-- 🤖 External Integrations.
-
-</details>
-
----
-
-<details>
-
 <summary><b>Which versions are supported?</b></summary>
 
-Current supported environment:
-
-- Minecraft 1.21.11+
-- Paper API
-- Java 25
+Paper 26.1.2 or newer, with Java 25. Spigot and Folia are not tested.
 
 </details>
-
----
 
 <details>
+<summary><b>Do players need to install anything?</b></summary>
 
-<summary><b>Can I use TimeEconomyPlugin on my server?</b></summary>
-
-Yes.
-
-The plugin is designed to be configurable and adaptable for Minecraft servers running Paper.
+No. The resource pack is optional and only changes how things look.
 
 </details>
-
----
 
 <details>
+<summary><b>Do I need a database?</b></summary>
 
-<summary><b>Will the plugin receive updates?</b></summary>
-
-Yes.
-
-TimeEconomyPlugin follows continuous development with new systems, improvements, optimizations and bug fixes planned for future releases.
+No. Everything is stored in YAML files inside `plugins/TimeEconomy`.
 
 </details>
 
----
+<details>
+<summary><b>Do I need Velocity or the Discord bot?</b></summary>
 
-# 🌍 Community
+No, both are optional. The Velocity side is only for proxies that accept premium and non-premium players at the same time.
 
-TimeEconomyPlugin is designed as a long-term Minecraft development project.
+</details>
 
-The objective is not only creating a plugin, but building a complete ecosystem focused on:
+<details>
+<summary><b>Can I use it on my server?</b></summary>
 
-- 📚 Clear documentation.
-- 🏗️ Clean architecture.
-- ⚡ Performance and stability.
-- ⚖️ Balanced gameplay systems.
-- 🌍 Open-source collaboration.
+Yes, within the terms of the license. Read [License](#-license) if your server or project is commercial.
 
-The project continues evolving through updates developed by **SpectroDinner DEV**.
-
----
-
-# 🏆 Project Milestones
-
-| Version | Status | Highlights |
-|:------:|:------:|-------------|
-| 🚀 v2.0.0 | ✅ Released | The Void Update |
-| 🔮 Future Versions | 📅 Planned | New gameplay and architecture improvements |
+</details>
 
 ---
 
 # ❤️ Credits
 
-## Main Development
-
 | Role | Member |
 |------|--------|
 | 🏢 Organization | SpectroDinner™ |
-| 💻 Development Branch | SpectroDinner DEV |
-| 👨‍💻 Lead Developer | Elmoderador |
-| ☕ Main Language | Java |
-| 🔧 API | Paper API |
-| 📦 Build Tool | Maven |
-
----
-
-## Technologies Used
+| 💻 Development branch | SpectroDinner DEV |
+| 👨‍💻 Lead developer | Elmoderador |
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=java,maven,github"/>
+<img src="https://skillicons.dev/icons?i=java,maven,github" alt="Java, Maven and GitHub">
 
 </div>
 
----
-
-# 🌐 Official Links
-
-<div align="center">
-
-| Resource | Link |
-|----------|------|
-| 💻 GitHub Repository | [TimeEconomyPlugin](https://github.com/Elmoderador/TimeEconomyPlugin) |
-| 📚 Documentation | Available in `/docs` |
-| 🐞 Issues | GitHub Issues |
-| 📦 Releases | GitHub Releases |
-
-</div>
-
----
-
-# ⭐ Support the Project
-
-If you find **TimeEconomyPlugin** useful, you can support the project by:
-
-- ⭐ Starring the repository.
-- 🐞 Reporting bugs.
-- 💡 Suggesting improvements.
-- 📚 Improving documentation.
-- 🔀 Contributing code.
-
-Every contribution helps the project continue growing.
+If you find TimeEconomyPlugin useful, a ⭐ on the repository helps a lot.
 
 ---
 
 # 📜 License
 
-TimeEconomyPlugin is distributed under the **SpectroDinner Public Source License**.
+TimeEconomyPlugin is distributed under the **SpectroDinner Public Source License (SPSL)**: source-available and non-commercial. See the [`LICENSE`](./LICENSE) file for the full terms.
 
-See the `LICENSE` file for more information.
-
----
-
-# 🚀 Final Notes
-
-TimeEconomyPlugin is more than a Minecraft plugin.
-
-It is a long-term software project created by **SpectroDinner™** and developed under **SpectroDinner DEV**, focused on:
-
-- Creating custom Minecraft gameplay systems.
-- Maintaining clean and scalable architecture.
-- Providing documented and maintainable software.
-- Continuously improving through updates.
-
-Built with:
-
-- ☕ Java
-- 🔧 Paper API
-- 📦 Maven
-- ❤️ Dedication and continuous development
+Releases published on Modrinth are distributed under the **GNU Affero General Public License v3.0 (AGPL-3.0)**.
 
 ---
 
 <div align="center">
-
-# ⏳ TimeEconomyPlugin
-
-### Official Minecraft Plugin
 
 Created by **SpectroDinner™**
 
@@ -972,17 +430,11 @@ Developed under **SpectroDinner DEV**
 
 <br>
 
-<img src="https://img.shields.io/badge/THANKS_FOR_VISITING-❤-red?style=for-the-badge">
+<img src="https://img.shields.io/badge/THANKS_FOR_VISITING-❤-red?style=for-the-badge" alt="Thanks for visiting">
 
 <br><br>
 
-**Built with Java, Paper API and dedication.**
-
-<br>
-
 <sub>Copyright © 2024 - SpectroDinner™</sub>
-<br>
-<sub>Developed by SpectroDinner DEV</sub>
 <br>
 <sub>Licensed under the SpectroDinner™ Public Source License</sub>
 
